@@ -1,0 +1,166 @@
+/* ==============================
+   Global Styles
+============================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  background: linear-gradient(45deg, #0a0a0a, #3a4452);
+}
+
+/* ==============================
+   Calculator Container
+============================== */
+
+.calculator {
+  width: min(100%, 360px);
+  padding: 1.4rem;
+  border: 1px solid #717377;
+  border-radius: 1rem;
+  box-shadow: 0 3px 15px rgba(113, 115, 119, 0.5);
+}
+
+.calculator h1 {
+  padding-bottom: 1rem;
+  color: #ddd;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 1.5rem;
+}
+
+/* ==============================
+   Calculator Display
+============================== */
+
+#inputBox {
+  width: 100%;
+  min-width: 0;
+  margin-bottom: 1rem;
+  padding: 1.5rem 1rem;
+  border: 1px solid grey;
+  border-radius: 0.8rem;
+  outline: none;
+  background: transparent;
+  box-shadow: 0 3px 15px rgba(94, 88, 86, 0.3);
+  color: #ddd;
+  font-size: 2rem;
+  text-align: right;
+}
+
+#inputBox::placeholder {
+  color: #ddd;
+  opacity: 1;
+}
+
+/* ==============================
+   Calculator Buttons
+============================== */
+
+.buttons > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+button {
+  flex: 1;
+  min-width: 0;
+  aspect-ratio: 1;
+  border: none;
+  border-radius: 50%;
+  background-color: transparent;
+  box-shadow: -8px -8px 15px rgba(255, 255, 255, 0.1);
+  color: #ddd;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #3a4452;
+}
+
+button:active {
+  transform: scale(0.94);
+}
+
+button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+/* Operators */
+
+.operator {
+  color: #6dee0a;
+}
+
+/* Equals Button */
+
+.equal-btn {
+  background-color: #fb7c14;
+  color: #fff;
+}
+
+.equal-btn:hover {
+  background-color: #662f02;
+}
+
+/* ==============================
+   Footer
+============================== */
+
+.footer {
+  width: 100%;
+  text-align: center;
+}
+
+.footer p {
+  color: #ddd;
+  font-size: 0.9rem;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* ==============================
+   Responsive Design
+============================== */
+
+@media (max-width: 360px) {
+  .calculator {
+    padding: 1rem;
+  }
+
+  button {
+    font-size: 1.25rem;
+  }
+
+  #inputBox {
+    font-size: 1.6rem;
+  }
+}
+
+/* ==============================
+   Reduced Motion
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+  button {
+    transition: none;
+  }
+}

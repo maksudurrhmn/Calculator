@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A simple and responsive calculator built with HTML, CSS, and JavaScript."
+    />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="calculator">
+      <h1>Calculator</h1>
+
+      <input
+        id="inputBox"
+        type="text"
+        placeholder="0"
+        aria-label="Calculator display"
+        autocomplete="off"
+        readonly
+      />
+
+      <div class="buttons">
+        <div>
+          <button class="operator" data-action="clear" type="button">AC</button>
+          <button class="operator" data-action="delete" type="button">DEL</button>
+          <button class="operator" data-value="%" type="button">%</button>
+          <button class="operator" data-value="/" type="button">/</button>
+        </div>
+
+        <div>
+          <button data-value="7" type="button">7</button>
+          <button data-value="8" type="button">8</button>
+          <button data-value="9" type="button">9</button>
+          <button class="operator" data-value="*" type="button">*</button>
+        </div>
+
+        <div>
+          <button data-value="4" type="button">4</button>
+          <button data-value="5" type="button">5</button>
+          <button data-value="6" type="button">6</button>
+          <button class="operator" data-value="-" type="button">-</button>
+        </div>
+
+        <div>
+          <button data-value="1" type="button">1</button>
+          <button data-value="2" type="button">2</button>
+          <button data-value="3" type="button">3</button>
+          <button class="operator" data-value="+" type="button">+</button>
+        </div>
+
+        <div>
+          <button data-value="00" type="button">00</button>
+          <button data-value="0" type="button">0</button>
+          <button data-value="." type="button">.</button>
+          <button class="equal-btn" data-action="calculate" type="button">=</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; All rights reserved | 2026</p>
+      <p>Created by Maksudur Rahman</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
